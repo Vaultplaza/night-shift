@@ -64,3 +64,8 @@ Night Shift knows what you tell it tonight. With [Vault Architect](https://vault
 It uses your normal Claude plan, so a long night uses more of it. Your computer has to stay on. Your agent keeps its own permission settings; this skill doesn't change them.
 
 MIT licence.
+
+## More free tools from Vault Plaza
+
+- **[Vault Auditor](https://github.com/Vaultplaza/vault-auditor):** See what your AI agent can't find in your vault.
+- **[Shortcuts](https://github.com/Vaultplaza/shortcuts):** Type two letters. Your agent does the whole job.
